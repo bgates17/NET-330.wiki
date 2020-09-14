@@ -3,3 +3,4 @@
 ## Labs:
 
 * [Lab 2-1](https://github.com/bgates17/NET-330/wiki/Lab-2-1)
+* [Lab 3-2](https://github.com/bgates17/NET-330/wiki/Lab-3-2)
