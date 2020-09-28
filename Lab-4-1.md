@@ -7,3 +7,19 @@
 | Visitor (120) | 300 | 10.1.2.0/23 | 255.255.254.0 | 10.1.2.1 - 10.1.3.254 | 10.1.2.1 | 10.1.2.10 - 10.1.3.254 |
 | Office (130) | 300 | 10.1.4.0/23 | 255.255.254.0 | 10.1.4.1 - 10.1.5.254 | 10.1.4.1 | 10.1.4.10 - 10.1.5.254 |
 | Counseling (140) | 150 | 10.1.6.0/24 | 255.255.255.0 | 10.1.6.1 - 10.1.6.254 | 10.1.6.1 | 10.1.6.10 - 10.1.6.254 |
+
+## Setting up Hospital Router
+* Enable Routing with ("IP routing") in CLI
+* Set up VLANs in config
+* In configure mode, "interface vlan 100" + "IP address 10.1.7.1 255.255.255.0"
+* Set ports 1 + 2 to trunk ports
+
+## Setting up North Core
+* Add the VLANs in config
+* Trunk ports on 1 + 2 ports
+
+# Setting up North Edge
+* Eth1 to trunk
+* Eth2-7 to Clinic
+* Eth8-11 to Visitor
+* Eth12-17 to Office
