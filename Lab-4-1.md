@@ -27,3 +27,5 @@
 ## Setting up DHCP
 * Give it address 0f 10.0.1.2
 * Go to services and turn on DHCP and create pools
+* interface vlan 100-140
+* IP helper-address 10.1.7.2 (DHCP Server Address)
