@@ -29,3 +29,5 @@
 * Go to services and turn on DHCP and create pools
 * interface vlan 100-140
 * IP helper-address 10.1.7.2 (DHCP Server Address)
+* An issue I came across was that DHCP wasn't assigning IP's because the hospital router wasn't connected through vlan 100 from eth3 to data center core
+*
