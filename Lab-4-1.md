@@ -18,8 +18,12 @@
 * Add the VLANs in config
 * Trunk ports on 1 + 2 ports
 
-# Setting up North Edge
+## Setting up North Edge
 * Eth1 to trunk
 * Eth2-7 to Clinic
 * Eth8-11 to Visitor
 * Eth12-17 to Office
+
+## Setting up DHCP
+* Give it address 0f 10.0.1.2
+* Go to services and turn on DHCP and create pools
