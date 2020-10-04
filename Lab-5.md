@@ -13,8 +13,8 @@
 * exit
 
 ## Routing
-* IP route 50.0.0.0 255.0.0.0 20.0.0.2
-
+* R0: IP route 50.0.0.0 255.0.0.0 20.0.0.2
+* R1: IP route 30.0.0.0 255.0.0.0 20.0.0.1
 ## NAT
 * interface fastethernet 0/0
 * IP nat inside
