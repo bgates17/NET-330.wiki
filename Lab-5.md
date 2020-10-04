@@ -25,3 +25,5 @@
 * IP nat inside source static 10.0.0.2 50.0.0.1
 
 # Lab 5-2:
+* Use commands from lab 5-1
+* R1: ip route 0.0.0.0 0.0.0.0 30.0.0.2
