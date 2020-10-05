@@ -42,5 +42,5 @@
 * access-list 1 permit 192.168.3.0 0.255.255.255
 * IP nat inside source list 1 pool test overload
 
-##Configuring Static NAT on Border Router
+## Configuring Static NAT on Border Router
 * IP nat inside source static 192.168.7.20 219.93.144.20
