@@ -9,3 +9,8 @@
 * On every router type the following for each interface:
 * router ospf 1
 * network (network address) (subnet mask) area 0
+
+## Securing OSPF with MD5
+* On every router type the following for each interface:
+* ip ospf message-digest-key 1 md5 secret
+* ip ospf authentication message-digest
