@@ -6,7 +6,6 @@
 * TURN ON INTERFACES
 
 ## Setting up OSPF
-* On every router type the following for each interface
-
-* router ospf 1
-* network (network address) (subnet mask) area 0
+* On every router type the following for each interface:
+** router ospf 1
+** network (network address) (subnet mask) area 0
