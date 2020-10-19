@@ -6,3 +6,5 @@
 * Do the above for data and core
 
 ## Setting up Routing
+* Enable routing with "IP routing" in CLI on switch
+* For each interface type "router ospf 1" and then "network (Net IP) (Subnet) area 0"
