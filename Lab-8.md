@@ -36,6 +36,8 @@
 ### On Partner
 * router bgp 34908
 * neighbor 192.168.3.1 remote-as 2054
+* network 10.15.6.1 mask 255.255.255.0
 ### On Customer
 * router bgp 5132
 * neighbor 192.168.4.1 remote-as 2054
+* network 10.200.24.1 mask 255.255.255.0
