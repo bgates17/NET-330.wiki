@@ -24,6 +24,7 @@
 ### On Vermont ISP
 * router bgp 1010
 * neighbor 192.168.1.2 remote-as 2054
+* neighbor 192.168.2.2 remote-as 1
 * network 192.168.1.0 mask 255.255.255.252
 ### On Pacific ISP
 * router bgp 2054
