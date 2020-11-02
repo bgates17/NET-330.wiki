@@ -9,3 +9,4 @@
 * [Lab 5](https://github.com/bgates17/NET-330/wiki/Lab-5)
 * [Lab 7](https://github.com/bgates17/NET-330/wiki/Lab-7)
 * [Lab 8](https://github.com/bgates17/NET-330/wiki/Lab-8)
+* [Lab 9](https://github.com/bgates17/NET-330/wiki/Lab-9)
