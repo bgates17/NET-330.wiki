@@ -17,6 +17,8 @@
 * set transform-set VPN-SET
 * match address 110
 * exit
+* interface FastEthernet 0/0
+* crpyto map VPN-MAP
 
 ## On Middlebury Router
 * IP route 0.0.0.0 0.0.0.0 140.230.18.1
