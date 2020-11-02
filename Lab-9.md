@@ -11,6 +11,7 @@
 * group 5
 * exit
 * crypto isakmp key NET330 address 140.230.18.2
+* crypto ipsec transform-set VPN-SET esp-aes esp-sha-hmac
 * crypto map VPN-MAP 10 ipsec-isakmp
 * description VPN connection to Middlebury
 * set peer 140.230.18.2
@@ -22,3 +23,4 @@
 
 ## On Middlebury Router
 * IP route 0.0.0.0 0.0.0.0 140.230.18.1
+* Do the same as Champlain Router but with different IP's
