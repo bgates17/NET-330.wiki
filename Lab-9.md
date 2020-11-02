@@ -4,7 +4,7 @@
 
 ## On Champlain Router
 * IP route 0.0.0.0 0.0.0.0 216.93.144.1
-* access-list 110 permit ip 172.16.84.0 255.255.255.0 192.168.25.0 255.255.255.0
+* access-list 110 permit ip 172.16.84.0 0.0.0.255 192.168.25.0 0.0.0.255
 * crypto isakmp policy 10
 * encryption aes 256
 * authentication pre-share
