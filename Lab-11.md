@@ -32,3 +32,29 @@
 * $AllowedSender UDP, 127.0.0.1
 * *.info;mail.none;authpriv.none;cron.none,local2.none /var/log/messages
 * local2.* /var/log/haproxy.log
+### Restart HAProxy
+* systemctl restart rsyslog
+* systemctl restart haproxy
+### Test
+* tail -f /var/log/haproxy.log
+* Connect to HAProxy frontend
+## Health Checks
+### Edit haproxy.cfg
+* server server1 (IP):80 check
+* server server2 (IP):80 check
+### Test
+* systemctl restart haproxy
+* tail -f /var/log/haproxy.log
+* turn off server2
+* try to connect to frontend
+* restart server2 and do a dhclient and systemctl restart httpd
+## Additional HAProxy Configurations
+### Edit httpd.conf on web servers
+* change the listen ports to 8008 instead of 80
+### Edit haproxy.cfg
+* Under backend servers:
+* option httpchk HEAD /index.html HTTP/1.1\r\nHost:server1
+### Test
+* tail -f /var/log/haproxy.log
+* rename index.html on server1
+* rename it back to index.html
