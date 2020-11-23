@@ -1,4 +1,4 @@
-# Lab 12-2 - IPv6 PT:
+# Lab 12-2 IPv6 PT:
 ## Addresses
 * 2620:E4:C000::/64 assigned prefix to Champlain College
 * 2001:1890:139D::/64 assigned prefix to Middlebury College
