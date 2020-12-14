@@ -1,5 +1,6 @@
 # Creating a Network with Packet Tracer:
 ## Network Assignments
+* [Excel Sheet](https://github.com/bgates17/NET-330)
 
 ## Configuration
 ### Configure Interfaces
