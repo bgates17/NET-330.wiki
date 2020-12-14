@@ -17,3 +17,9 @@
 * exit
 * router ospf 1
 * area 0 authentication message-digest
+### Setting up DHCP
+* Create a server and put it in Central Data Edge
+* Give it an IP on the network
+* In services turn on DHCP and create pools
+* For each vlan interface on each router type "IP helper-address (DHCP address)"
+* Change to dhcp on workstations
