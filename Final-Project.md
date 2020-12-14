@@ -6,5 +6,6 @@
 * Connect everything with cables
 * On router Interfaces just go into config and manually type the IP and Subnet Mask
 * On the switches configure in CLI with "interface vlan 1" and "IP address (IP) (subnet)" and then "no shut"
+* IP helper-address (gateway)
 ### Configure Vlan's
 *
