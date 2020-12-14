@@ -23,3 +23,5 @@
 * In services turn on DHCP and create pools
 * For each vlan interface on each router type "IP helper-address (DHCP address)"
 * Change to dhcp on workstations
+### ISP Routing
+* On each border router type "IP route 0.0.0.0 0.0.0.0 (ip_of_ISP_interface_for_network)"
